@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsPlush: string
 {
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:a-arrow-down */
+    case AArrowDown = 'withicons-plush:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:a-arrow-up */
+    case AArrowUp = 'withicons-plush:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:a-large-small */
     case ALargeSmall = 'withicons-plush:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:abacus */
+    case Abacus = 'withicons-plush:abacus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:accessibility */
     case Accessibility = 'withicons-plush:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:alarm-clock-off */
     case AlarmClockOff = 'withicons-plush:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-plush:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:alert-circle */
     case AlertCircle = 'withicons-plush:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:angry */
     case Angry = 'withicons-plush:angry';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ant */
+    case Ant = 'withicons-plush:ant';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:aperture */
     case Aperture = 'withicons-plush:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:armchair */
     case Armchair = 'withicons-plush:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-big-down */
+    case ArrowBigDown = 'withicons-plush:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-big-left */
+    case ArrowBigLeft = 'withicons-plush:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-big-right */
+    case ArrowBigRight = 'withicons-plush:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-big-up */
     case ArrowBigUp = 'withicons-plush:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-plush:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-down-up */
+    case ArrowDownUp = 'withicons-plush:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-left */
     case ArrowLeft = 'withicons-plush:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-right */
     case ArrowRight = 'withicons-plush:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-right-left */
+    case ArrowRightLeft = 'withicons-plush:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-plush:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-plush:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:avocado */
+    case Avocado = 'withicons-plush:avocado';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:award */
     case Award = 'withicons-plush:award';
 
@@ -298,14 +331,26 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-plush:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:badge-help */
+    case BadgeHelp = 'withicons-plush:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:badge-info */
     case BadgeInfo = 'withicons-plush:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:badge-minus */
+    case BadgeMinus = 'withicons-plush:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:badge-percent */
     case BadgePercent = 'withicons-plush:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:badge-plus */
+    case BadgePlus = 'withicons-plush:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:badge-x */
     case BadgeX = 'withicons-plush:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:baggage-claim */
+    case BaggageClaim = 'withicons-plush:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:baguette */
     case Baguette = 'withicons-plush:baguette';
@@ -327,6 +372,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:banknote */
     case Banknote = 'withicons-plush:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-plush:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:barcode */
     case Barcode = 'withicons-plush:barcode';
@@ -363,6 +411,12 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:bed */
     case Bed = 'withicons-plush:bed';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:bed-double */
+    case BedDouble = 'withicons-plush:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:bed-single */
+    case BedSingle = 'withicons-plush:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:bee */
     case Bee = 'withicons-plush:bee';
@@ -412,11 +466,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:black-cat */
     case BlackCat = 'withicons-plush:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:blinds */
+    case Blinds = 'withicons-plush:blinds';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:blocks */
     case Blocks = 'withicons-plush:blocks';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:bluetooth */
     case Bluetooth = 'withicons-plush:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:bluetooth-connected */
+    case BluetoothConnected = 'withicons-plush:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:bluetooth-off */
     case BluetoothOff = 'withicons-plush:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:book */
     case Book = 'withicons-plush:book';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:book-heart */
+    case BookHeart = 'withicons-plush:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:book-marked */
     case BookMarked = 'withicons-plush:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:boxes */
     case Boxes = 'withicons-plush:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:boxing-glove */
+    case BoxingGlove = 'withicons-plush:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:braces */
     case Braces = 'withicons-plush:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:briefcase-medical */
     case BriefcaseMedical = 'withicons-plush:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:bring-to-front */
+    case BringToFront = 'withicons-plush:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:broom */
     case Broom = 'withicons-plush:broom';
@@ -517,11 +586,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cable */
     case Cable = 'withicons-plush:cable';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cable-car */
+    case CableCar = 'withicons-plush:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cactus */
     case Cactus = 'withicons-plush:cactus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cake */
     case Cake = 'withicons-plush:cake';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cake-slice */
+    case CakeSlice = 'withicons-plush:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:calculator */
     case Calculator = 'withicons-plush:calculator';
@@ -535,8 +610,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:calendar-clock */
     case CalendarClock = 'withicons-plush:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:calendar-cog */
+    case CalendarCog = 'withicons-plush:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:calendar-dates */
+    case CalendarDates = 'withicons-plush:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:calendar-days */
     case CalendarDays = 'withicons-plush:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:calendar-fold */
+    case CalendarFold = 'withicons-plush:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:calendar-heart */
     case CalendarHeart = 'withicons-plush:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:camera-off */
     case CameraOff = 'withicons-plush:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:camera-plus */
+    case CameraPlus = 'withicons-plush:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:candy */
     case Candy = 'withicons-plush:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:car-front */
     case CarFront = 'withicons-plush:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:caravan */
+    case Caravan = 'withicons-plush:caravan';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:carrot */
     case Carrot = 'withicons-plush:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cash-register */
     case CashRegister = 'withicons-plush:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cassette-tape */
+    case CassetteTape = 'withicons-plush:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cast */
     case Cast = 'withicons-plush:cast';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:castle */
+    case Castle = 'withicons-plush:castle';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cat */
     case Cat = 'withicons-plush:cat';
@@ -634,6 +730,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-plush:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-bubble */
+    case ChartBubble = 'withicons-plush:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-candlestick */
     case ChartCandlestick = 'withicons-plush:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-gantt */
     case ChartGantt = 'withicons-plush:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-histogram */
+    case ChartHistogram = 'withicons-plush:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-line */
     case ChartLine = 'withicons-plush:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-pie */
     case ChartPie = 'withicons-plush:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-radar */
+    case ChartRadar = 'withicons-plush:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-scatter */
     case ChartScatter = 'withicons-plush:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-spline */
     case ChartSpline = 'withicons-plush:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-treemap */
+    case ChartTreemap = 'withicons-plush:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chart-waterfall */
+    case ChartWaterfall = 'withicons-plush:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:check */
     case Check = 'withicons-plush:check';
@@ -717,6 +828,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chevrons-up-down */
     case ChevronsUpDown = 'withicons-plush:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chili */
+    case Chili = 'withicons-plush:chili';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:chinese-knot */
     case ChineseKnot = 'withicons-plush:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:clock-check */
     case ClockCheck = 'withicons-plush:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:clock-plus */
+    case ClockPlus = 'withicons-plush:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:close */
     case Close = 'withicons-plush:close';
 
@@ -853,8 +970,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cloud-lightning */
     case CloudLightning = 'withicons-plush:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cloud-lock */
+    case CloudLock = 'withicons-plush:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cloud-moon */
     case CloudMoon = 'withicons-plush:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-plush:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cloud-off */
     case CloudOff = 'withicons-plush:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:contact */
     case Contact = 'withicons-plush:contact';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:contact-round */
+    case ContactRound = 'withicons-plush:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:contactless */
     case Contactless = 'withicons-plush:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:copy-check */
     case CopyCheck = 'withicons-plush:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:copy-plus */
+    case CopyPlus = 'withicons-plush:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:corner-down-left */
     case CornerDownLeft = 'withicons-plush:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:corner-up-right */
     case CornerUpRight = 'withicons-plush:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cow */
+    case Cow = 'withicons-plush:cow';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:cpu */
     case Cpu = 'withicons-plush:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:crown */
     case Crown = 'withicons-plush:crown';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:crutch */
+    case Crutch = 'withicons-plush:crutch';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:crystal-ball */
     case CrystalBall = 'withicons-plush:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:dollar-sign */
     case DollarSign = 'withicons-plush:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:dolphin */
+    case Dolphin = 'withicons-plush:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:donut */
     case Donut = 'withicons-plush:donut';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:door-closed */
     case DoorClosed = 'withicons-plush:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:door-lock */
+    case DoorLock = 'withicons-plush:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:door-open */
     case DoorOpen = 'withicons-plush:door-open';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:download */
     case Download = 'withicons-plush:download';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:drafting-compass */
+    case DraftingCompass = 'withicons-plush:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:drag-handle */
     case DragHandle = 'withicons-plush:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:droplet */
     case Droplet = 'withicons-plush:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:droplet-off */
+    case DropletOff = 'withicons-plush:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:droplets */
     case Droplets = 'withicons-plush:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:egg */
     case Egg = 'withicons-plush:egg';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:egg-fried */
+    case EggFried = 'withicons-plush:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:elephant */
+    case Elephant = 'withicons-plush:elephant';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:eraser */
     case Eraser = 'withicons-plush:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:fence */
     case Fence = 'withicons-plush:fence';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ferris-wheel */
+    case FerrisWheel = 'withicons-plush:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file */
     case File = 'withicons-plush:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-audio */
     case FileAudio = 'withicons-plush:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-badge */
+    case FileBadge = 'withicons-plush:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-box */
+    case FileBox = 'withicons-plush:file-box';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-chart */
     case FileChart = 'withicons-plush:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-down */
     case FileDown = 'withicons-plush:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-heart */
+    case FileHeart = 'withicons-plush:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-image */
     case FileImage = 'withicons-plush:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-json */
     case FileJson = 'withicons-plush:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-key */
+    case FileKey = 'withicons-plush:file-key';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-lock */
     case FileLock = 'withicons-plush:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-question */
     case FileQuestion = 'withicons-plush:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-scan */
+    case FileScan = 'withicons-plush:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-search */
     case FileSearch = 'withicons-plush:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-signature */
+    case FileSignature = 'withicons-plush:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-spreadsheet */
     case FileSpreadsheet = 'withicons-plush:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-symlink */
+    case FileSymlink = 'withicons-plush:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-terminal */
+    case FileTerminal = 'withicons-plush:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-text */
     case FileText = 'withicons-plush:file-text';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-up */
     case FileUp = 'withicons-plush:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-user */
+    case FileUser = 'withicons-plush:file-user';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:file-video */
     case FileVideo = 'withicons-plush:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:fingerprint */
     case Fingerprint = 'withicons-plush:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:fire-extinguisher */
+    case FireExtinguisher = 'withicons-plush:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:firecracker */
     case Firecracker = 'withicons-plush:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:fish */
     case Fish = 'withicons-plush:fish';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:fishing-rod */
+    case FishingRod = 'withicons-plush:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:flag */
     case Flag = 'withicons-plush:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:flask-conical */
     case FlaskConical = 'withicons-plush:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:flask-round */
+    case FlaskRound = 'withicons-plush:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:flip-horizontal */
     case FlipHorizontal = 'withicons-plush:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:flower */
     case Flower = 'withicons-plush:flower';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:flower-2 */
+    case Flower_2 = 'withicons-plush:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder */
     case Folder = 'withicons-plush:folder';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-archive */
+    case FolderArchive = 'withicons-plush:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-check */
     case FolderCheck = 'withicons-plush:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-closed */
+    case FolderClosed = 'withicons-plush:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-code */
+    case FolderCode = 'withicons-plush:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-cog */
+    case FolderCog = 'withicons-plush:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-down */
     case FolderDown = 'withicons-plush:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-git */
+    case FolderGit = 'withicons-plush:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-heart */
+    case FolderHeart = 'withicons-plush:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-input */
+    case FolderInput = 'withicons-plush:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-kanban */
+    case FolderKanban = 'withicons-plush:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-key */
+    case FolderKey = 'withicons-plush:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-lock */
     case FolderLock = 'withicons-plush:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-open */
     case FolderOpen = 'withicons-plush:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-output */
+    case FolderOutput = 'withicons-plush:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-pen */
+    case FolderPen = 'withicons-plush:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-plus */
     case FolderPlus = 'withicons-plush:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-search */
     case FolderSearch = 'withicons-plush:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-sync */
+    case FolderSync = 'withicons-plush:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:folder-tree */
     case FolderTree = 'withicons-plush:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:footprints */
     case Footprints = 'withicons-plush:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:forklift */
+    case Forklift = 'withicons-plush:forklift';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:forward */
     case Forward = 'withicons-plush:forward';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:french-fries */
+    case FrenchFries = 'withicons-plush:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:frown */
     case Frown = 'withicons-plush:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:git-branch-plus */
     case GitBranchPlus = 'withicons-plush:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:git-cherry-pick */
+    case GitCherryPick = 'withicons-plush:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:git-commit */
     case GitCommit = 'withicons-plush:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:grid-2x2 */
     case Grid_2x2 = 'withicons-plush:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:grid-3x3 */
+    case Grid_3x3 = 'withicons-plush:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:grip-horizontal */
     case GripHorizontal = 'withicons-plush:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:gulal */
     case Gulal = 'withicons-plush:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ham */
+    case Ham = 'withicons-plush:ham';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hammer */
     case Hammer = 'withicons-plush:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hand-coins */
     case HandCoins = 'withicons-plush:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hand-grab */
+    case HandGrab = 'withicons-plush:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hand-heart */
     case HandHeart = 'withicons-plush:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hand-helping */
+    case HandHelping = 'withicons-plush:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hand-metal */
+    case HandMetal = 'withicons-plush:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hand-sanitizer */
+    case HandSanitizer = 'withicons-plush:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:handshake */
     case Handshake = 'withicons-plush:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:heading-3 */
     case Heading_3 = 'withicons-plush:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:heading-4 */
+    case Heading_4 = 'withicons-plush:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:headphones */
     case Headphones = 'withicons-plush:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:history */
     case History = 'withicons-plush:history';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hockey */
+    case Hockey = 'withicons-plush:hockey';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:holi-splash */
     case HoliSplash = 'withicons-plush:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hospital */
     case Hospital = 'withicons-plush:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hospital-bed */
+    case HospitalBed = 'withicons-plush:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hot-cocoa */
     case HotCocoa = 'withicons-plush:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hot-dog */
+    case HotDog = 'withicons-plush:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:hotel */
     case Hotel = 'withicons-plush:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ice-cream */
     case IceCream = 'withicons-plush:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-plush:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:id-card */
     case IdCard = 'withicons-plush:id-card';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:image */
     case Image = 'withicons-plush:image';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:image-down */
+    case ImageDown = 'withicons-plush:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:image-minus */
+    case ImageMinus = 'withicons-plush:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:image-off */
     case ImageOff = 'withicons-plush:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:image-play */
+    case ImagePlay = 'withicons-plush:image-play';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:image-plus */
     case ImagePlus = 'withicons-plush:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:image-sparkles */
     case ImageSparkles = 'withicons-plush:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:image-up */
+    case ImageUp = 'withicons-plush:image-up';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:images */
     case Images = 'withicons-plush:images';
@@ -1537,6 +1822,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:info-circle */
     case InfoCircle = 'withicons-plush:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:iron */
+    case Iron = 'withicons-plush:iron';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:italic */
     case Italic = 'withicons-plush:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:kanban */
     case Kanban = 'withicons-plush:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:kayak */
+    case Kayak = 'withicons-plush:kayak';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:key */
     case Key = 'withicons-plush:key';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:key-round */
     case KeyRound = 'withicons-plush:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:key-square */
+    case KeySquare = 'withicons-plush:key-square';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:keyboard */
     case Keyboard = 'withicons-plush:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:keyboard-off */
+    case KeyboardOff = 'withicons-plush:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:kite */
     case Kite = 'withicons-plush:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:laddoo */
     case Laddoo = 'withicons-plush:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ladybug */
+    case Ladybug = 'withicons-plush:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:lamp */
     case Lamp = 'withicons-plush:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:lamp-ceiling */
+    case LampCeiling = 'withicons-plush:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:lamp-desk */
     case LampDesk = 'withicons-plush:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:lamp-floor */
+    case LampFloor = 'withicons-plush:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:landmark */
     case Landmark = 'withicons-plush:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:layout-list */
     case LayoutList = 'withicons-plush:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-plush:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:layout-template */
     case LayoutTemplate = 'withicons-plush:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:leaf */
     case Leaf = 'withicons-plush:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:leafy-green */
+    case LeafyGreen = 'withicons-plush:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:library */
     case Library = 'withicons-plush:library';
@@ -1623,6 +1935,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:lightbulb-off */
     case LightbulbOff = 'withicons-plush:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:lighthouse */
+    case Lighthouse = 'withicons-plush:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:link */
     case Link = 'withicons-plush:link';
@@ -1639,6 +1954,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-checks */
     case ListChecks = 'withicons-plush:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-collapse */
+    case ListCollapse = 'withicons-plush:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-filter */
     case ListFilter = 'withicons-plush:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-plus */
     case ListPlus = 'withicons-plush:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-start */
+    case ListStart = 'withicons-plush:list-start';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-todo */
     case ListTodo = 'withicons-plush:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-tree */
     case ListTree = 'withicons-plush:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-video */
+    case ListVideo = 'withicons-plush:list-video';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:list-x */
     case ListX = 'withicons-plush:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:loader-circle */
     case LoaderCircle = 'withicons-plush:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-plush:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:locate-fixed */
     case LocateFixed = 'withicons-plush:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:lunar-drum */
     case LunarDrum = 'withicons-plush:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:lungs */
+    case Lungs = 'withicons-plush:lungs';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:magnet */
     case Magnet = 'withicons-plush:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:map-pin-check */
     case MapPinCheck = 'withicons-plush:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:map-pin-house */
+    case MapPinHouse = 'withicons-plush:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:map-pin-off */
     case MapPinOff = 'withicons-plush:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:map-pin-plus */
     case MapPinPlus = 'withicons-plush:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:map-pinned */
+    case MapPinned = 'withicons-plush:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:marigold */
     case Marigold = 'withicons-plush:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:megaphone */
     case Megaphone = 'withicons-plush:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:megaphone-off */
+    case MegaphoneOff = 'withicons-plush:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:meh */
     case Meh = 'withicons-plush:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-circle-more */
     case MessageCircleMore = 'withicons-plush:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-circle-off */
+    case MessageCircleOff = 'withicons-plush:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-circle-plus */
     case MessageCirclePlus = 'withicons-plush:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-circle-question */
     case MessageCircleQuestion = 'withicons-plush:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-circle-reply */
+    case MessageCircleReply = 'withicons-plush:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-circle-warning */
+    case MessageCircleWarning = 'withicons-plush:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-circle-x */
+    case MessageCircleX = 'withicons-plush:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-square */
     case MessageSquare = 'withicons-plush:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-square-dot */
     case MessageSquareDot = 'withicons-plush:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-square-heart */
+    case MessageSquareHeart = 'withicons-plush:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-square-more */
+    case MessageSquareMore = 'withicons-plush:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-square-plus */
     case MessageSquarePlus = 'withicons-plush:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-square-quote */
+    case MessageSquareQuote = 'withicons-plush:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:message-square-text */
     case MessageSquareText = 'withicons-plush:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:messages */
     case Messages = 'withicons-plush:messages';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:messages-square */
+    case MessagesSquare = 'withicons-plush:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:mic-2 */
+    case Mic_2 = 'withicons-plush:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:mic-vocal */
     case MicVocal = 'withicons-plush:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:monitor */
     case Monitor = 'withicons-plush:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:monitor-check */
+    case MonitorCheck = 'withicons-plush:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:monitor-off */
     case MonitorOff = 'withicons-plush:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:monitor-play */
+    case MonitorPlay = 'withicons-plush:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:monitor-smartphone */
     case MonitorSmartphone = 'withicons-plush:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:monitor-speaker */
+    case MonitorSpeaker = 'withicons-plush:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:moon */
     case Moon = 'withicons-plush:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:move */
     case Move = 'withicons-plush:move';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:move-diagonal */
+    case MoveDiagonal = 'withicons-plush:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:mushroom */
     case Mushroom = 'withicons-plush:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:music-note */
     case MusicNote = 'withicons-plush:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:music-off */
+    case MusicOff = 'withicons-plush:music-off';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:navigation */
     case Navigation = 'withicons-plush:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:octagon-x */
     case OctagonX = 'withicons-plush:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:octopus */
+    case Octopus = 'withicons-plush:octopus';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:oven */
     case Oven = 'withicons-plush:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:package-plus */
     case PackagePlus = 'withicons-plush:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:package-search */
+    case PackageSearch = 'withicons-plush:package-search';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:package-x */
     case PackageX = 'withicons-plush:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:panel-bottom */
     case PanelBottom = 'withicons-plush:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:panel-left */
+    case PanelLeft = 'withicons-plush:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:panel-left-close */
     case PanelLeftClose = 'withicons-plush:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:paw-print */
     case PawPrint = 'withicons-plush:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:peach */
+    case Peach = 'withicons-plush:peach';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:peacock-feather */
     case PeacockFeather = 'withicons-plush:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pear */
+    case Pear = 'withicons-plush:pear';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pen-line */
     case PenLine = 'withicons-plush:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pencil */
     case Pencil = 'withicons-plush:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pencil-off */
+    case PencilOff = 'withicons-plush:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pencil-ruler */
     case PencilRuler = 'withicons-plush:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:percent */
     case Percent = 'withicons-plush:percent';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:person-cycling */
+    case PersonCycling = 'withicons-plush:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:person-dancing */
+    case PersonDancing = 'withicons-plush:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:person-running */
     case PersonRunning = 'withicons-plush:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:person-swimming */
     case PersonSwimming = 'withicons-plush:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:person-walking */
+    case PersonWalking = 'withicons-plush:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:phone */
     case Phone = 'withicons-plush:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:phone-outgoing */
     case PhoneOutgoing = 'withicons-plush:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:phone-plus */
+    case PhonePlus = 'withicons-plush:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:piano */
     case Piano = 'withicons-plush:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pin-off */
     case PinOff = 'withicons-plush:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pinata */
+    case Pinata = 'withicons-plush:pinata';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pipette */
     case Pipette = 'withicons-plush:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:plum-blossom */
     case PlumBlossom = 'withicons-plush:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:plumbob */
+    case Plumbob = 'withicons-plush:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:plus */
     case Plus = 'withicons-plush:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:popcorn */
     case Popcorn = 'withicons-plush:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:postcard */
+    case Postcard = 'withicons-plush:postcard';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:potted-plant */
     case PottedPlant = 'withicons-plush:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:presentation */
     case Presentation = 'withicons-plush:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:pretzel */
+    case Pretzel = 'withicons-plush:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:printer */
     case Printer = 'withicons-plush:printer';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:printer-check */
+    case PrinterCheck = 'withicons-plush:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:projector */
     case Projector = 'withicons-plush:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rangoli-pattern */
     case RangoliPattern = 'withicons-plush:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rat */
+    case Rat = 'withicons-plush:rat';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:receipt */
     case Receipt = 'withicons-plush:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:redo */
     case Redo = 'withicons-plush:redo';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:redo-2 */
+    case Redo_2 = 'withicons-plush:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:refresh */
     case Refresh = 'withicons-plush:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rocket */
     case Rocket = 'withicons-plush:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:roller-coaster */
+    case RollerCoaster = 'withicons-plush:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rolling-pin */
     case RollingPin = 'withicons-plush:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rose-bouquet */
     case RoseBouquet = 'withicons-plush:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rotate-3d */
+    case Rotate_3d = 'withicons-plush:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rotate-ccw */
     case RotateCcw = 'withicons-plush:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rss */
     case Rss = 'withicons-plush:rss';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:rugby */
+    case Rugby = 'withicons-plush:rugby';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ruler */
     case Ruler = 'withicons-plush:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:scan-face */
     case ScanFace = 'withicons-plush:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:scan-line */
+    case ScanLine = 'withicons-plush:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:scan-qr-code */
+    case ScanQrCode = 'withicons-plush:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:scan-search */
     case ScanSearch = 'withicons-plush:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:screen-share */
     case ScreenShare = 'withicons-plush:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:screen-share-off */
+    case ScreenShareOff = 'withicons-plush:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:screwdriver */
     case Screwdriver = 'withicons-plush:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:send-horizontal */
     case SendHorizontal = 'withicons-plush:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:send-to-back */
+    case SendToBack = 'withicons-plush:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:server */
     case Server = 'withicons-plush:server';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:server-cog */
     case ServerCog = 'withicons-plush:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:server-crash */
+    case ServerCrash = 'withicons-plush:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:server-off */
     case ServerOff = 'withicons-plush:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shield-alert */
     case ShieldAlert = 'withicons-plush:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shield-ban */
+    case ShieldBan = 'withicons-plush:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shield-check */
     case ShieldCheck = 'withicons-plush:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-plush:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shield-half */
     case ShieldHalf = 'withicons-plush:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shirt */
     case Shirt = 'withicons-plush:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shoe */
+    case Shoe = 'withicons-plush:shoe';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shopping-bag */
     case ShoppingBag = 'withicons-plush:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-plush:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shopping-cart-x */
+    case ShoppingCartX = 'withicons-plush:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shovel */
     case Shovel = 'withicons-plush:shovel';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shower-head */
     case ShowerHead = 'withicons-plush:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shrimp */
+    case Shrimp = 'withicons-plush:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:shuffle */
     case Shuffle = 'withicons-plush:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:signal */
     case Signal = 'withicons-plush:signal';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:signal-high */
+    case SignalHigh = 'withicons-plush:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:signal-zero */
+    case SignalZero = 'withicons-plush:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:signature */
     case Signature = 'withicons-plush:signature';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:signpost */
     case Signpost = 'withicons-plush:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:sim-card */
+    case SimCard = 'withicons-plush:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:siren */
     case Siren = 'withicons-plush:siren';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:skateboard */
+    case Skateboard = 'withicons-plush:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:skip-back */
     case SkipBack = 'withicons-plush:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:sliders */
     case Sliders = 'withicons-plush:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-plush:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:smartphone */
     case Smartphone = 'withicons-plush:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:smartphone-charging */
     case SmartphoneCharging = 'withicons-plush:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:smartphone-lock */
+    case SmartphoneLock = 'withicons-plush:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:smartphone-message */
     case SmartphoneMessage = 'withicons-plush:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:smile-plus */
     case SmilePlus = 'withicons-plush:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:snail */
+    case Snail = 'withicons-plush:snail';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:snake */
+    case Snake = 'withicons-plush:snake';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:snow-globe */
     case SnowGlobe = 'withicons-plush:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:snowboard */
+    case Snowboard = 'withicons-plush:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:snowflake */
     case Snowflake = 'withicons-plush:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:split */
     case Split = 'withicons-plush:split';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:spray-can */
+    case SprayCan = 'withicons-plush:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:sprout */
     case Sprout = 'withicons-plush:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:square-minus */
     case SquareMinus = 'withicons-plush:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:square-play */
+    case SquarePlay = 'withicons-plush:square-play';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:square-plus */
     case SquarePlus = 'withicons-plush:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-plush:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:square-terminal */
     case SquareTerminal = 'withicons-plush:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:square-x */
     case SquareX = 'withicons-plush:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:squirrel */
+    case Squirrel = 'withicons-plush:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:stamp */
     case Stamp = 'withicons-plush:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:sun-moon */
     case SunMoon = 'withicons-plush:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:sun-snow */
+    case SunSnow = 'withicons-plush:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:sunrise */
     case Sunrise = 'withicons-plush:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:superscript */
     case Superscript = 'withicons-plush:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:surfboard */
+    case Surfboard = 'withicons-plush:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:surprised */
     case Surprised = 'withicons-plush:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tablet */
     case Tablet = 'withicons-plush:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tablet-smartphone */
+    case TabletSmartphone = 'withicons-plush:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:taco */
+    case Taco = 'withicons-plush:taco';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tag */
     case Tag = 'withicons-plush:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:text-cursor-input */
     case TextCursorInput = 'withicons-plush:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:text-quote */
+    case TextQuote = 'withicons-plush:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:text-search */
     case TextSearch = 'withicons-plush:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ticket */
     case Ticket = 'withicons-plush:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ticket-check */
+    case TicketCheck = 'withicons-plush:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ticket-percent */
     case TicketPercent = 'withicons-plush:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tickets-plane */
+    case TicketsPlane = 'withicons-plush:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:timer */
     case Timer = 'withicons-plush:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:timer-reset */
     case TimerReset = 'withicons-plush:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:toaster */
+    case Toaster = 'withicons-plush:toaster';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:toggle */
     case Toggle = 'withicons-plush:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:toggle-right */
+    case ToggleRight = 'withicons-plush:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:toilet */
     case Toilet = 'withicons-plush:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tornado */
     case Tornado = 'withicons-plush:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tractor */
+    case Tractor = 'withicons-plush:tractor';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:traffic-cone */
     case TrafficCone = 'withicons-plush:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:train */
     case Train = 'withicons-plush:train';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tram-front */
+    case TramFront = 'withicons-plush:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:trash */
     case Trash = 'withicons-plush:trash';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:trash-2 */
     case Trash_2 = 'withicons-plush:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:trash-x */
+    case TrashX = 'withicons-plush:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tree-deciduous */
     case TreeDeciduous = 'withicons-plush:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:trending-up */
     case TrendingUp = 'withicons-plush:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:trending-up-down */
+    case TrendingUpDown = 'withicons-plush:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:triangle */
     case Triangle = 'withicons-plush:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:truck */
     case Truck = 'withicons-plush:truck';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:trumpet */
+    case Trumpet = 'withicons-plush:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:turtle */
     case Turtle = 'withicons-plush:turtle';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tv */
     case Tv = 'withicons-plush:tv';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:tv-minimal */
+    case TvMinimal = 'withicons-plush:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:type */
     case Type = 'withicons-plush:type';
@@ -2800,11 +3355,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:umbrella */
     case Umbrella = 'withicons-plush:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:umbrella-off */
+    case UmbrellaOff = 'withicons-plush:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:underline */
     case Underline = 'withicons-plush:underline';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:undo */
     case Undo = 'withicons-plush:undo';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:undo-2 */
+    case Undo_2 = 'withicons-plush:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:ungroup */
     case Ungroup = 'withicons-plush:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:user-heart */
     case UserHeart = 'withicons-plush:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:user-key */
+    case UserKey = 'withicons-plush:user-key';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:user-lock */
     case UserLock = 'withicons-plush:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:user-round */
     case UserRound = 'withicons-plush:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:user-round-check */
+    case UserRoundCheck = 'withicons-plush:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:user-round-plus */
+    case UserRoundPlus = 'withicons-plush:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:user-search */
     case UserSearch = 'withicons-plush:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:users-round */
     case UsersRound = 'withicons-plush:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:users-x */
+    case UsersX = 'withicons-plush:users-x';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:utensils */
     case Utensils = 'withicons-plush:utensils';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:utensils-crossed */
     case UtensilsCrossed = 'withicons-plush:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:vacuum */
+    case Vacuum = 'withicons-plush:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:variable */
     case Variable = 'withicons-plush:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:video-plus */
     case VideoPlus = 'withicons-plush:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:violin */
+    case Violin = 'withicons-plush:violin';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:virus */
     case Virus = 'withicons-plush:virus';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:voicemail */
     case Voicemail = 'withicons-plush:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:volcano */
+    case Volcano = 'withicons-plush:volcano';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:volleyball */
     case Volleyball = 'withicons-plush:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:vr-headset */
     case VrHeadset = 'withicons-plush:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:walkie-talkie */
+    case WalkieTalkie = 'withicons-plush:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:wallet */
     case Wallet = 'withicons-plush:wallet';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:wallet-cards */
     case WalletCards = 'withicons-plush:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:wallet-minimal */
+    case WalletMinimal = 'withicons-plush:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:wand */
     case Wand = 'withicons-plush:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:water-balloon */
     case WaterBalloon = 'withicons-plush:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:watermelon */
+    case Watermelon = 'withicons-plush:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:waves */
     case Waves = 'withicons-plush:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsPlush: string
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:weight */
     case Weight = 'withicons-plush:weight';
 
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:whale */
+    case Whale = 'withicons-plush:whale';
+
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:wheat */
     case Wheat = 'withicons-plush:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:whistle */
+    case Whistle = 'withicons-plush:whistle';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:wifi */
     case Wifi = 'withicons-plush:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsPlush: string
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:workflow */
     case Workflow = 'withicons-plush:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:worm */
+    case Worm = 'withicons-plush:worm';
 
     /** @see https://icones.js.org/collection/withicons-plush?icon=withicons-plush:worried */
     case Worried = 'withicons-plush:worried';
